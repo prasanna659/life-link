@@ -1,0 +1,15 @@
+package com.lifelink.model.enums;
+
+public enum AuditAction {
+    LOGIN,
+    LOGOUT,
+    PROFILE_UPDATE,
+    MEDICAL_NOTES_UPDATE,
+    BLOOD_REQUEST_CREATE,
+    DONATION_RECORDED,
+    INVENTORY_UPDATE,
+    ADMIN_VIEW_DONOR,
+    ACCOUNT_LOCKED,
+    REQUEST_RESPONSE,
+    REQUEST_STATUS_UPDATE
+}

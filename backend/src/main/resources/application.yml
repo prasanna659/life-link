@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: lifelink
+  profiles:
+    active: dev
+
+server:
+  port: ${SERVER_PORT:8080}
+
+lifelink:
+  frontend-url: ${FRONTEND_URL:http://localhost:5173}
+  dev-auto-keys: false
+  jwt:
+    access-expiry-minutes: 15
+    refresh-expiry-days: 7
+    private-key: ${JWT_PRIVATE_KEY:}
+    public-key: ${JWT_PUBLIC_KEY:}
+  encryption:
+    aes-key: ${AES_ENCRYPTION_KEY:}
